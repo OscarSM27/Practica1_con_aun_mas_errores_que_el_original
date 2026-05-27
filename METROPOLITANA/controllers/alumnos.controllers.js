@@ -1,4 +1,4 @@
-import { Alumnos } from "../models/alumnos.models.js";
+import { Productos } from "../models/alumnos.models.js";
 
 Alumnos.create({
     Alumno: 'Cesar',
@@ -24,6 +24,6 @@ Alumnos.create({
     Materia: 'Aplicaiones Web'
 });
 
-export const testMetro =() => {
+const testMetro =() => {
     console.log('Si se esta llamando al controlador Metropolitana');
 }

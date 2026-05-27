@@ -6,4 +6,4 @@ const EsquemaEmpleados = new Schema({
     Sueldo: Number
 });
 
-export const Empleados = model('Empleados', EsquemaEmpleados);
+const Empleados = model('Empleados', EsquemaEmpleados);

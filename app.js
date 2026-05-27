@@ -1,5 +1,4 @@
 import mongoose from 'mongoose';
-import express from 'express';
 import cors from 'cors';
 import dotenv from 'dotenv';
 import { testNISSAN } from './NISSAN/controllers/empleados.controllers.js';
@@ -17,6 +16,4 @@ app.use(cors());
 
 app.listen(4000, () => console.log('Funciona el servidor'));
 
-testNISSAN();
-testMetro();
-testGANDHI();
+test();

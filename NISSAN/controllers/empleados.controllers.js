@@ -1,4 +1,4 @@
-import { Empleados } from '../models/empleados.models.js';
+import { Alumnos } from '../models/empleados.models.js';
 
 Empleados.create({
     No_de_empleado: 12345,
@@ -12,6 +12,6 @@ Empleados.create({
     Sueldo: 60000
 });
 
-export const testNISSAN = () => {
+const testNISSAN = () => {
     console.log('Si se esta llamando al controlador Nissan'); 
 }

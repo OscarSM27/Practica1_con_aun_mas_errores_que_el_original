@@ -1,4 +1,4 @@
-import { Productos } from "../models/productos.models.js";
+import { Empleados } from "../models/productos.models.js";
 
 Productos.create({
     Producto: 'Cuaderno',
@@ -18,6 +18,6 @@ Productos.create({
     Precio: 3
 });
 
-export const testGANDHI = () => {
+const testGANDHI = () => {
     console.log('Si se esta llamando al controlador Gandhi');
 }

@@ -6,4 +6,4 @@ const EsquemaProductos = new Schema({
     Precio: Number
 });
 
-export const Productos = model('Productos', EsquemaProductos);
+const Productos = model('Productos', EsquemaProductos);

@@ -6,4 +6,4 @@ const EsquemaAlumnos = new Schema({
     Materia: String
 });
 
-export const Alumnos = model('Alumnos', EsquemaAlumnos);
+const Alumnos = model('Alumnos', EsquemaAlumnos);
